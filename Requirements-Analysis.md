@@ -3,6 +3,7 @@
 ## Functional
 ## Non-Functional
 ## User Requirements
+## System Requirements
 1. Ability to edit/view/download personal info such as: Name, age(conditional), location, photo, contact, languages, additional info, (following)groups, current position, education history, job history, project history, honors and awards history, courses history
 2. This system will have a message system (messenger)
 3. This system will have a Connection system:
