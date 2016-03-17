@@ -13,3 +13,7 @@ c. Ability to show people you may know
 5. Skills system: allow you to edit skills and allow connections to comment your skills 
 
 ## System Requirements
+1. Operating system: Windows, OS X, LINUX, iOS, Android
+2. Able to view on any main browser
+3. Data storage server
+4. Connected to internet and others on the internet
