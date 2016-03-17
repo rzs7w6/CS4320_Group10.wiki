@@ -4,3 +4,4 @@
 * [Group Members](https://github.com/rzs7w6/CS4320_Group10/wiki/Group-Members)
 * [Glossary](https://github.com/rzs7w6/CS4320_Group10/wiki/Glossary)
 * [Use Case Diagram](https://github.com/rzs7w6/CS4320_Group10/wiki/Use-Case-Diagram)
+* [Screen Sketch](https://github.com/rzs7w6/CS4320_Group10/wiki/Screen-Sketch)
