@@ -1,5 +1,6 @@
 # Requirements Analysis
 ## Use Cases
+## Functional
 ## Non-Functional
 ## User Requirements
 1. Ability to edit/view/download personal info such as: Name, age(conditional), location, photo, contact, languages, additional info, (following)groups, current position, education history, job history, project history, honors and awards history, courses history
