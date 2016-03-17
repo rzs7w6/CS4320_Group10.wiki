@@ -11,4 +11,5 @@ b. Accept/reject invitations,
 c. Ability to show people you may know
 4. Email system: will send notifications i.e. who want to add you, who viewed your profile, etc
 5. Skills system: allow you to edit skills and allow connections to comment your skills 
+
 ## System Requirements
