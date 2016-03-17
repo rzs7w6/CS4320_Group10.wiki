@@ -1,4 +1,3 @@
-
 # Requirements Analysis
 ## Use Cases
 1. The user will be able to view and edit their own personal information.
@@ -12,16 +11,18 @@
 1. Be able to edit/view/download user’s own personal files such as: Name, age(conditional), location, photo, contact, languages, additional info, (following)groups, current position, education history, job history, project history, honors and awards history, courses history.
 2. Message system: be able to see your connectors’ status(online/offline/busy/afk atc); send messages/emoji to anyone who has an account; set up an automatic reply for when user is not available at the moment.
 3. Connection system: be able to search other users by names/schools etc; be able to add/delete/blocklist other users as connectors.
-4. Email notice system: send an email to a user whenever his connectors have changes in his occupations; Or someone wants to add you as a connector.
-5. Recommend system: based on your info, recommend the most probable other users you may know.
+4. Email notice system: send an email to a user whenever his connectors have changes in his occupations, or someone wants to add you as a connector; users are able to unsubscribe so will no longer receive email notice. 
+5. Recommend system: based on your info, recommend other users you most probably may know.
 6. Skill system: allow users to edit/add/delete skills; will indicate several probable skills based on the initial letters users put on; users’ connectors are allowed to compliment on the skills.
+7. History: Users should be able to view their historical data.
   
 ## Non-Functional
 1. The system will never take longer than 5 seconds to complete an action.
 2. User information will be protected and not hacked.
 3. The system will be able to recover the data after a crash.
 4. The system will be able to hold more than 1000 users at one time.
-5.  
+5.  The system will be easy to manage and maintenance.
+6.  The people recommended are no more than 6 people on one page.
 
 ## User Requirements
 1. Ability to edit/view/download personal info such as: Name, age(conditional), location, photo, contact, languages, additional info, (following)groups, current position, education history, job history, project history, honors and awards history, courses history
