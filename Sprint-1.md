@@ -37,11 +37,11 @@ Responsible by Jiayu Xia, Yudong Xiang
 Responsible by Qi Su
 1. Complete design of the user interface (all screens)
 2. Complete design of the information architecture (how the clicking works; what clicks lead to what pages, etc.)
-Login page
+- Login page
 https://drive.google.com/file/d/0B8-udym8c8RSTGNxcXVjRDlWQU0/view?usp=sharing
-Home page & landing page 
+- Home page & landing page 
 https://drive.google.com/file/d/0B8-udym8c8RSTGZpRUg5SVFUTmc/view?usp=sharing
-Search result page
+- Search result page
 https://drive.google.com/file/d/0B8-udym8c8RSdEFHZ2ZUbS1haE0/view?usp=sharing
 
 ### Testing 
