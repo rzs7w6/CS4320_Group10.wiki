@@ -51,3 +51,7 @@ Responsible by  Robert
 3. Describe regression testing and your regression testing plan.
 4. Describe how your team will perform integration testing. What needs to be integrated? When?
 5. Describe which tests are for verification and which tests are for validation
+
+
+
+### [Google Doc Link](https://docs.google.com/document/d/1pVqihhe-mXRvkGdDNw7XtQspVqWnohPqQGV8JK5pxjY/edit?usp=sharing)
