@@ -14,24 +14,33 @@
 
 ## Sprint 1 Milestone Targets
 ### General
-1. Sprint Documentation: Xiao Xiao
-2. Complete setup of Azure: Robert
-3. Organize GitHub repo: Qi Su
+1. Sprint Documentation 
+Responsed by  Xiao Xiao
+2. Complete setup of Azure 
+Responsed by  Robert
+3. Organize GitHub repo 
+Responsed by  Qi Su
 
 ### Database
-#### Finalize ERD: Jiayu Xia, Yudong Xiang
+#### Finalize ERD 
+Responsed by  Jiayu Xia, Yudong Xiang
 [Pic should be here]
 
-#### Database creation SQL (Data Definition Language):Jiayu Xia, Yudong Xiang
+#### Database creation SQL (Data Definition Language) 
+Responsed by Jiayu Xia, Yudong Xiang
 [Code should be here]
 
-#### Implement DB, seed data for development:Jiayu Xia, Yudong Xiang
+#### Implement DB, seed data for development 
+Responsed by Jiayu Xia, Yudong Xiang
 
-### User Interface:Qi Su
+### User Interface 
+Responsed by Qi Su
 1. Complete design of the user interface (all screens)
 2. Complete design of the information architecture (how the clicking works; what clicks lead to what pages, etc.)
+[pic should be here]
 
-### Testing: Robert
+### Testing 
+Responsed by  Robert
 1. Build user acceptance test scenarios for documented requirements on separate Wiki page, linked to all sprints.
 2. Build unit test scenarios
 3. Describe regression testing and your regression testing plan.
