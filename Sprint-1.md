@@ -24,11 +24,11 @@ Responsed by  Qi Su
 ### Database
 #### Finalize ERD 
 Responsed by  Jiayu Xia, Yudong Xiang
-[Pic should be here]
+-[Pic should be here]
 
 #### Database creation SQL (Data Definition Language) 
 Responsed by Jiayu Xia, Yudong Xiang
-[Code should be here]
+-[Code should be here]
 
 #### Implement DB, seed data for development 
 Responsed by Jiayu Xia, Yudong Xiang
@@ -37,7 +37,7 @@ Responsed by Jiayu Xia, Yudong Xiang
 Responsed by Qi Su
 1. Complete design of the user interface (all screens)
 2. Complete design of the information architecture (how the clicking works; what clicks lead to what pages, etc.)
-[pic should be here]
+-[pic should be here]
 
 ### Testing 
 Responsed by  Robert
