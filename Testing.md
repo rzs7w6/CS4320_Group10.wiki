@@ -4,6 +4,10 @@
 1. Admin is able to view and edit all accounts and their personal information.
 2. Admin is able to view all the chat history.
 3. Admin can see connections between other users.  
+
+
+
+
 ###User: 
 1. User will be able to View and Edit their own personal information.
 2. User will be able to send messages to other users.
