@@ -1,6 +1,6 @@
-# Testing
-## User Acceptance Test Scenarios
-* Administrator:
+# Testing  
+## User Acceptance Test Scenarios  
+* Administrator:  
 1. Admin is able to view and edit all accounts and their personal information.
 2. Admin is able to view all the chat history.
 3. Admin can see connections between other users.
