@@ -1,16 +1,16 @@
-# Testing  
-## User Acceptance Test Scenarios  
-* Administrator:  
-1. Admin is able to view and edit all accounts and their personal information.
-2. Admin is able to view all the chat history.
-3. Admin can see connections between other users.
-* User:
-1. User will be able to View and Edit their own personal information.
-2. User will be able to send messages to other users.
-3. User will be able to add connections to their network.
-4. User will be able to view a list of people they know.
-5. The user will be able to receive emails with updates to their profile.
-6. The user will be able to add skills they have and recommend other’s skills.
+Testing
+User Acceptance Test Scenarios
+Administrator:
+Admin is able to view and edit all accounts and their personal information.
+Admin is able to view all the chat history.
+Admin can see connections between other users.
+User:
+User will be able to View and Edit their own personal information.
+User will be able to send messages to other users.
+User will be able to add connections to their network.
+User will be able to view a list of people they know.
+The user will be able to receive emails with updates to their profile.
+The user will be able to add skills they have and recommend other’s skills.
 Unit Test Scenarios
 Edit/View Personal Information Checklist:
 Value
