@@ -1,5 +1,5 @@
 # Sprint 1
---
+
 ## Meeting Location/Time
 - Student Center
 - Thursday, March 24th,2016
