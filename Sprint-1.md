@@ -24,7 +24,7 @@ Responsible by  Qi Su
 ### Database
 #### Finalize ERD 
 Responsible by  Jiayu Xia, Yudong Xiang
-- [Pic should be here]
+-ERD for Database https://drive.google.com/open?id=0B906QrXUX16KQ1N1T0Y5OVB6WW8
 
 #### Database creation SQL (Data Definition Language) 
 Responsible by Jiayu Xia, Yudong Xiang
