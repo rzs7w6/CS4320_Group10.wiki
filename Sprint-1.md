@@ -24,7 +24,7 @@ Responsible by  Qi Su
 ### Database
 #### Finalize ERD 
 Responsible by  Jiayu Xia, Yudong Xiang
--ERD for Database [ERD](https://docs.google.com/drawings/d/19MoZPCsbb4UqrTSlrjLYmLvjP6iT6aiwnUXF4QpjU7g)
+-[ERD for Database](https://docs.google.com/drawings/d/19MoZPCsbb4UqrTSlrjLYmLvjP6iT6aiwnUXF4QpjU7g)
 
 #### Database creation SQL (Data Definition Language) 
 Responsible by Jiayu Xia, Yudong Xiang
@@ -36,16 +36,12 @@ Responsible by Jiayu Xia, Yudong Xiang
 Responsible by Qi Su
 1. Complete design of the user interface (all screens)
 2. Complete design of the information architecture (how the clicking works; what clicks lead to what pages, etc.)
-- Login page
-https://drive.google.com/file/d/0B8-udym8c8RSTGNxcXVjRDlWQU0/view?usp=sharing
-- Home page & landing page 
-https://drive.google.com/file/d/0B8-udym8c8RSTGZpRUg5SVFUTmc/view?usp=sharing
-- Search result page
-https://drive.google.com/file/d/0B8-udym8c8RSdEFHZ2ZUbS1haE0/view?usp=sharing
+- [Login page](https://drive.google.com/file/d/0B8-udym8c8RSTGNxcXVjRDlWQU0/view?usp=sharing)
+- [Home page & landing page] (https://drive.google.com/file/d/0B8-udym8c8RSTGZpRUg5SVFUTmc/view?usp=sharing)
+- [Search result page](https://drive.google.com/file/d/0B8-udym8c8RSdEFHZ2ZUbS1haE0/view?usp=sharing)
 
 ### Testing 
 Responsible by  Robert
 The whole testing doc could be found in google doc.
-
 
 ### [Google Doc Link](https://docs.google.com/document/d/1pVqihhe-mXRvkGdDNw7XtQspVqWnohPqQGV8JK5pxjY/edit?usp=sharing)
