@@ -28,6 +28,7 @@ Responsible by  Jiayu Xia, Yudong Xiang
 
 #### Database creation SQL (Data Definition Language) 
 Responsible by Jiayu Xia, Yudong Xiang
+#####[Code Link](https://docs.google.com/document/d/1t3UjwMVtTwD8OBC-BB-f4W1k5RaTjduQPtoxZ0VyH8Q/edit?usp=sharing)
 
 #### Implement DB, seed data for development 
 Responsible by Jiayu Xia, Yudong Xiang
