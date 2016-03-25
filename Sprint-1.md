@@ -46,12 +46,7 @@ https://drive.google.com/file/d/0B8-udym8c8RSdEFHZ2ZUbS1haE0/view?usp=sharing
 
 ### Testing 
 Responsible by  Robert
-1. Build user acceptance test scenarios for documented requirements on separate Wiki page, linked to all sprints.
-2. Build unit test scenarios
-3. Describe regression testing and your regression testing plan.
-4. Describe how your team will perform integration testing. What needs to be integrated? When?
-5. Describe which tests are for verification and which tests are for validation
-
+The whole testing doc could be found in google doc.
 
 
 ### [Google Doc Link](https://docs.google.com/document/d/1pVqihhe-mXRvkGdDNw7XtQspVqWnohPqQGV8JK5pxjY/edit?usp=sharing)
