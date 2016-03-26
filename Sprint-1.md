@@ -32,6 +32,7 @@ Responsible by Jiayu Xia, Yudong Xiang
 
 #### Implement DB, seed data for development 
 Responsible by Jiayu Xia, Yudong Xiang
+######Please check the link above as included in DDL code!
 
 ### User Interface 
 Responsible by Qi Su
