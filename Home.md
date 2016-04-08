@@ -6,4 +6,4 @@
 * [Use Case Diagram](https://github.com/rzs7w6/CS4320_Group10/wiki/Use-Case-Diagram)
 * [Screen Sketch](https://github.com/rzs7w6/CS4320_Group10/wiki/Screen-Sketch)
 * [Sprint 1](https://github.com/rzs7w6/CS4320_Group10/wiki/Sprint-1)
-
+* [DML](https://github.com/rzs7w6/CS4320_Group10/wiki/DML)
