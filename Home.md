@@ -1,4 +1,4 @@
-# Welcome to the CS4320_Group10 wiki!
+# Welcome to the CS4320 Group10 - SuperLinkedin wiki
 ## Initial Info    
 * [Group Members](https://github.com/rzs7w6/CS4320_Group10/wiki/Group-Members)  
 * [Glossary](https://github.com/rzs7w6/CS4320_Group10/wiki/Glossary)  
