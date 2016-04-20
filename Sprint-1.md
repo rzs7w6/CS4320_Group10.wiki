@@ -1,5 +1,5 @@
 # Sprint 1
-
+### [Google Doc Link](https://docs.google.com/document/d/1pVqihhe-mXRvkGdDNw7XtQspVqWnohPqQGV8JK5pxjY/edit?usp=sharing)
 ## Meeting Location/Time
 - Student Center
 - Thursday, March 24th,2016
@@ -46,4 +46,3 @@ Responsible by Qi Su
 Responsible by  Robert
 The whole testing doc could be found in google doc.
 
-### [Google Doc Link](https://docs.google.com/document/d/1pVqihhe-mXRvkGdDNw7XtQspVqWnohPqQGV8JK5pxjY/edit?usp=sharing)
